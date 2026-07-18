@@ -1,0 +1,161 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f1f1f1;
+}
+
+.principal{
+    display: flex;
+    flex: 1;
+    align-items: flex-start;
+}
+
+.cabecalho{
+    background-color: #fbc5d8 ;
+    padding: 20px;
+    font-size: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif,;
+    border:1px solid black;
+    border-radius: 4px;
+}
+
+.logo {
+    color: #382f32;
+    display: flex;
+
+}
+
+.login{
+    font-size: 25px;
+    display: flex;
+    unicode-bidi:isolate;
+    gap: 25px;
+    margin-right: 20px;
+}
+
+.login a {
+    color: #382f32;
+}
+
+.produtos{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;    
+}
+
+.produtos p{
+    display: flex;
+    padding: 3px;
+}
+
+.cards{
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.produtos{
+    background-color: #ffeaf2;
+    border-radius: 10px;
+    border: 1px solid #382f32;
+}
+
+.img {
+    object-fit: contain;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    padding: 5px;
+    margin: 5px;
+}
+
+.cabecalho_menu {
+    display: flex;
+    justify-content: center;
+}
+
+.menu_lateral{
+    width: 220px;
+    background-color: #fcd9e5;
+    color: #382f32;
+    padding: 20px;
+    margin: 20px;
+   
+    border-radius: 10px;
+    border: 1px, solid;
+}
+
+.menu{
+    list-style: none;
+}
+
+.menu li{
+    margin: 15px 0;
+    cursor: pointer;
+
+}
+
+.menu li:hover{
+    color: #f1396d;
+    transform: scale(1.1);
+}
+
+.rodape {
+    background-color: #fbc5d8;
+    color: #382f32;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 15px;
+    justify-content: center;
+    border: 1px, solid, black;
+    border-radius: 4px;
+}
+
+.links_rodape{
+    display: flex;
+    gap: 20px;
+}
+
+.links_rodape a{
+    text-decoration: none;
+    color: #382f32;
+}
+
+.links_rodape a:hover{
+    text-decoration: underline;
+    color: #f1396d;
+}
+
+.img_rodape {
+    display: flex;
+    width: 25px;
+}
+
+
+
+
+
+
+
+
+
+/*
+.color1 { #382f32 }; Preto Claro
+.color2 { #ffeaf2 }; Rosinha
+.color3 { #fcd9e5 }; Mais rosinha
+.color4 { #fbc5d8 }; Rosa Mais forte
+.color5 { #f1396d }; Cereja
